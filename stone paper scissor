@@ -1,0 +1,16 @@
+import services
+
+while True:
+    print("\n1 Balance\n2 Deposit\n3 Withdraw\n4 Statement\n5 Exit")
+    ch = input("Choose: ")
+
+    if ch == "1":
+        services.show_balance()
+    elif ch == "2":
+        services.deposit()
+    elif ch == "3":
+        services.withdraw()
+    elif ch == "4":
+        services.statement()
+    else:
+        break
